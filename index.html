@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Realistic Physics Light Bulb</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+    <body>
+
+        <div class="fixture">
+            <svg class="bulb-svg" viewBox="0 0 120 180" xmlns="http://www.w3.org/2000/svg">
+                <path class="filament-wire" d="M 50 140 L 50 90 L 40 70 L 60 50 L 80 70 L 70 90 L 70 140" />
+                <path class="filament-glow" d="M 40 70 L 60 50 L 80 70" />
+                <line x1="50" y1="90" x2="70" y2="90" stroke="#444" stroke-width="2" />
+                <path d="M 55 90 L 65 90 L 65 140 L 55 140 Z" fill="rgba(255,255,255,0.1)" />
+                <path class="glass"
+                    d="M 60 10 C 15 10, 10 75, 42 115 C 47 122, 45 140, 45 140 L 75 140 C 75 140, 73 122, 78 115 C 110 75, 105 10, 60 10 Z" />
+
+                <path d="M 35 30 C 25 50, 25 70, 45 100" fill="none" stroke="rgba(255,255,255,0.3)" stroke-width="3"
+                    stroke-linecap="round" filter="blur(1px)" />
+
+                <path d="M 43 140 L 77 140 L 74 170 L 46 170 Z" fill="#666" />
+                <path d="M 44 145 C 60 148, 76 142, 76 145" fill="none" stroke="#444" stroke-width="2" />
+                <path d="M 44 152 C 60 155, 76 149, 76 152" fill="none" stroke="#444" stroke-width="2" />
+                <path d="M 45 159 C 60 162, 75 156, 75 159" fill="none" stroke="#444" stroke-width="2" />
+                <path d="M 45 166 C 60 169, 75 163, 75 166" fill="none" stroke="#444" stroke-width="2" />
+
+                <path d="M 48 170 L 72 170 C 72 175, 65 180, 60 180 C 55 180, 48 175, 48 170 Z" fill="#222" />
+            </svg>
+
+            <canvas id="ropeCanvas" width="300" height="400"></canvas>
+        </div>
+
+        <script src="script.js"></script>
+    </body>
+
+</html>
